@@ -3,13 +3,13 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme-title-dark.svg">
-    <img src="assets/readme-title-light.svg" width="1000" alt="In-Context Learning for Robots: Methods and Applications">
+    <img src="assets/readme-title-light.svg" width="1000" alt="In-Context Learning for Robots: Foundations, Agentic Systems, and Self-Improvement">
   </picture>
 </h1>
 
 <div align="center">
 
-[📄 Paper](https://jethrojames.github.io/awesome-robots-icl/assets/robot-icl-survey.pdf?v=20261116) | [arXiv](https://arxiv.org/abs/2609.36012) | [🌐 Project Page](https://jethrojames.github.io/awesome-robots-icl/) | [🤗 Discussion](https://huggingface.co/papers/2609.36012) | [简体中文](README_zh-CN.md)
+[📄 Paper](https://jethrojames.github.io/awesome-robots-icl/assets/robot-icl-survey.pdf?v=20261205) | [arXiv](https://arxiv.org/abs/2609.36012) | [🌐 Project Page](https://jethrojames.github.io/awesome-robots-icl/) | [🤗 Discussion](https://huggingface.co/papers/2609.36012) | [简体中文](README_zh-CN.md)
 
 Haojian Huang<sup>1,2</sup>, Zexi Li<sup>1,3</sup>, Junhao Guo<sup>1</sup>, Yehang Zhang<sup>1,2</sup>, Wenxuan Peng<sup>1,4</sup>, Bohan Zhou<sup>1,3</sup>,<br>Weilin Ruan<sup>1,3</sup>, Leyi Wu<sup>1,2</sup>, Chenxu Wang<sup>1,5</sup>, Jianchong Su<sup>1,2</sup>, Binghui Xie<sup>1,3</sup>, Wosong Chen<sup>1,2</sup>,<br>Yingjie Xu<sup>1,2</sup>, Tianhao Zhou<sup>1,2</sup>, Suzeyu Chen<sup>1,2</sup>, Pukun Zhao<sup>1</sup>, Jiaqi He<sup>1</sup>, Xinyi Li<sup>1,3</sup>,<br>Runze Li<sup>7</sup>, Peiran Dong<sup>1,3</sup>, Shaoxiang Dang<sup>1</sup>, Jing Huang<sup>1</sup>, Yingbing Chen<sup>1</sup>, Yifan Chang<sup>1</sup>,<br>Tianyi Zhang<sup>1</sup>, Shiyuan Deng<sup>1</sup>, Haozhi Wang<sup>1</sup>, Yangkai Wei<sup>1</sup>, Wenqian Li<sup>1</sup>, Han Yang<sup>1</sup>,<br>Kaiwen Zhou<sup>1</sup>, Huaping Liu<sup>5</sup>, James Cheng<sup>3</sup>, Rui Shao<sup>6</sup>, Donglin Wang<sup>7</sup>, Yaochu Jin<sup>7</sup>,<br>Jianye Hao<sup>8</sup>, Ying-Cong Chen<sup>1,2,&#42;</sup>, Yinchuan Li<sup>1,&#42;</sup>
 
@@ -24,9 +24,9 @@ Haojian Huang<sup>1,2</sup>, Zexi Li<sup>1,3</sup>, Junhao Guo<sup>1</sup>, Yeha
 <a id="overview"></a>
 <a id="introduction"></a>
 
-This is the official repository for [*In-Context Learning for Robots: Methods and Applications*](https://arxiv.org/abs/2609.36012).
+This is the official repository for [*In-Context Learning for Robots: Foundations, Agentic Systems, and Self-Improvement*](https://jethrojames.github.io/awesome-robots-icl/paper.html).
 
-How can robots use demonstrations, instructions, and interaction to perform new tasks without retraining for each one? Our survey organizes this question around **how context becomes action**: through conditioned policies, geometric transfer, world-model-based control, or skill and agent execution. We compare the transfer assumptions behind these interfaces and the roles of training, correspondence, and memory. The discussion connects manipulation and navigation to execution feedback, experience reuse, and evaluation. This repository maintains the accompanying collection of papers, technical reports, datasets, and code, currently covering **724 works**.
+How can a robot use new evidence to act now and learn better next time? The survey connects **robot in-context learning**, **agentic systems**, and **self-improvement** through four context-to-action interfaces: conditioned policies, geometric transfer, world-model-based control, and skill or program execution. We trace how training, correspondence, memory, and verification support these interfaces, then examine how retained knowledge helps later tasks. This repository maintains the accompanying collection of papers, technical reports, datasets, and code, currently covering **724 works**.
 
 ![Research landscape from control and policy learning to in-context task learning, physical recursive self-improvement, and collective knowledge evolution](assets/robot-icl-overview.png)
 
@@ -34,22 +34,22 @@ How can robots use demonstrations, instructions, and interaction to perform new 
 
 ## Reading guide
 
-This **robotics in-context learning survey** follows how contextual evidence becomes physical action. The [project-page guide](https://jethrojames.github.io/awesome-robots-icl/#guide) introduces the definition, adaptation regimes, and evaluation questions.
+This **robotics in-context learning survey** follows contextual evidence through physical execution, agentic knowledge reuse, and self-improvement. The [project-page guide](https://jethrojames.github.io/awesome-robots-icl/#guide) introduces the definition, adaptation regimes, and evaluation questions.
 
-- **Why context?** Demonstrations specify a task; interaction reveals hidden state or dynamics. [Section 2](https://jethrojames.github.io/awesome-robots-icl/assets/robot-icl-survey.pdf?v=20261116#page=5) distinguishes these information sources from prior motor competence and task-specific fine-tuning.
-- **How does it change action?** [Section 3](https://jethrojames.github.io/awesome-robots-icl/assets/robot-icl-survey.pdf?v=20261116#page=14) compares action distributions, motion references, predicted futures, and executable procedures, together with their correspondence and memory requirements.
-- **When does it help?** [Section 7](https://jethrojames.github.io/awesome-robots-icl/assets/robot-icl-survey.pdf?v=20261116#page=65) connects responsiveness to teaching, physical transfer, and retained-experience benefits to measurable evaluation conditions.
-- **How can learning improve?** [Section 8.5](https://jethrojames.github.io/awesome-robots-icl/assets/robot-icl-survey.pdf?v=20261116#page=79) connects active coaching with verified self-reflection: choosing useful teaching and retaining transferable skills, with RoboCoach and RoboRSI as concrete starting points.
+- **Why context?** Demonstrations specify a task; interaction reveals hidden state or dynamics. [Section 2](https://jethrojames.github.io/awesome-robots-icl/read.html#sec-foundations) distinguishes these information sources from prior motor competence and task-specific fine-tuning.
+- **How does it change action?** [Section 3](https://jethrojames.github.io/awesome-robots-icl/read.html#sec-methods) compares action distributions, motion references, predicted futures, and executable procedures, together with their correspondence and memory requirements.
+- **When does it help?** [Section 7](https://jethrojames.github.io/awesome-robots-icl/read.html#sec-evaluation) connects responsiveness to teaching, physical transfer, and retained-experience benefits to measurable evaluation conditions.
+- **How can learning improve?** [Section 8.5](https://jethrojames.github.io/awesome-robots-icl/read.html#sec:icl-self-improvement) connects active coaching with verified self-reflection: choosing useful teaching and retaining transferable skills, with RoboCoach and RoboRSI as concrete starting points.
 
 The [paper information page](https://jethrojames.github.io/awesome-robots-icl/paper.html) contains the complete abstract of the current author revision and citation exports. The catalogue is updated independently of published paper versions; comparison branches include neighboring methods where they clarify a context-learning mechanism.
 
-Start from a related topic: [vision-language-action models](https://jethrojames.github.io/awesome-robots-icl/vision-language-action-models.html), [learning from demonstration](https://jethrojames.github.io/awesome-robots-icl/learning-from-demonstration.html), [world models](https://jethrojames.github.io/awesome-robots-icl/robot-world-models.html), [embodied-agent memory](https://jethrojames.github.io/awesome-robots-icl/robot-memory.html), [robot self-improvement](https://jethrojames.github.io/awesome-robots-icl/robot-self-improvement.html), or [vision-language navigation](https://jethrojames.github.io/awesome-robots-icl/robot-navigation.html). Each guide connects the topic to survey sections and original studies. [Browse all topics](https://jethrojames.github.io/awesome-robots-icl/topics.html) or [read the complete HTML survey](https://jethrojames.github.io/awesome-robots-icl/read.html).
+Start from a related topic: [agentic robotics](https://jethrojames.github.io/awesome-robots-icl/agentic-robotics.html), [vision-language-action models](https://jethrojames.github.io/awesome-robots-icl/vision-language-action-models.html), [learning from demonstration](https://jethrojames.github.io/awesome-robots-icl/learning-from-demonstration.html), [world models](https://jethrojames.github.io/awesome-robots-icl/robot-world-models.html), [embodied-agent memory](https://jethrojames.github.io/awesome-robots-icl/robot-memory.html), [robot self-improvement](https://jethrojames.github.io/awesome-robots-icl/robot-self-improvement.html), or [vision-language navigation](https://jethrojames.github.io/awesome-robots-icl/robot-navigation.html). Each guide connects the topic to survey sections and original studies. [Browse all topics](https://jethrojames.github.io/awesome-robots-icl/topics.html) or [read the complete HTML survey](https://jethrojames.github.io/awesome-robots-icl/read.html).
 
 <a id="news"></a>
 
 ## 📢 Latest News
 
-- **2026-11-16**: The updated survey traces the development of robot ICL through its mechanisms, transfer assumptions, and limitations, integrating recent research (**115 pages, 690 references**).
+- **2026-12-05**: The revised survey connects the foundations of robot in-context learning with agentic systems and self-improvement, unifying its discussion of contextual execution, knowledge reuse, and subsequent learning (**115 pages, 690 references**).
 - **2026-10-14**: Robotics Outlook — <a href="https://zhidx.com/p/600798.html"><img src="docs/assets/platforms/wechat.svg" width="20" height="20" alt="WeChat" /> Understanding In-Context Learning for Robots</a>
 - **2026-10-11**: X — <a href="https://x.com/Jethro_H37/status/2109247427102531920"><img src="docs/assets/platforms/x.svg" width="20" height="20" alt="X" /> Can robots learn a new chore without retraining?</a>
 - **2026-10-05**: Xiaohongshu — <a href="https://www.xiaohongshu.com/explore/6ac357750000000002013351?xsec_token=ABiMKwxP-Lzf9MjSx9KvLeONTkrMdbtBaoT8nLuRFPZhg=&amp;xsec_source=pc_search&amp;source=web_explore_feed"><img src="docs/assets/platforms/xiaohongshu.svg" width="28" height="20" alt="Xiaohongshu" /> Robot ICL: Turning Demonstrations into Action</a>
@@ -1307,7 +1307,7 @@ If you find the survey useful, please cite it. Download [BibTeX](citation.bib), 
 
 ```bibtex
 @article{huang2026roboticl,
-  title = {In-Context Learning for Robots: Methods and Applications},
+  title = {In-Context Learning for Robots: Foundations, Agentic Systems, and Self-Improvement},
   author = {Huang, Haojian and Li, Zexi and Guo, Junhao and Zhang, Yehang and
             Peng, Wenxuan and Zhou, Bohan and Ruan, Weilin and Wu, Leyi and
             Wang, Chenxu and Su, Jianchong and Xie, Binghui and Chen, Wosong and

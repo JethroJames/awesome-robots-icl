@@ -1,4 +1,4 @@
-In-Context Learning for Robots: Methods and Applications
+In-Context Learning for Robots: Foundations, Agentic Systems, and Self-Improvement
 Project-page vision film
 
 A robot shouldn't need a new training run for every new household task. What if teaching it were as natural as showing it what you mean?

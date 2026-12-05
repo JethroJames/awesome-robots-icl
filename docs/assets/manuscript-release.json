@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "author_revision_date": "2026-11-16",
+  "author_revision_date": "2026-12-05",
   "arxiv_record": "https://arxiv.org/abs/2609.36012",
   "arxiv_update_included": false,
   "pages": 115,
@@ -19,8 +19,8 @@
   "first_public_2026": 462,
   "files": {
     "robot-icl-survey.pdf": {
-      "sha256": "3f725a01715644abc0188a8e7e51ee2cb33dcca05043aeaa75cf1295bebfb2c6",
-      "bytes": 30445165
+      "sha256": "ddd23a4f0b94ac725eae42527fc4f5f3caa0fcc60ee2db83b0756482b82fadd1",
+      "bytes": 30444136
     },
     "figure9.png": {
       "sha256": "4ad644aeb3a01cdc570e0aa359ac585b3bff75fcbc247fe5bc37338b097cee29",
@@ -35,10 +35,11 @@
       "bytes": 335079
     },
     "supplement-s1.zip": {
-      "sha256": "e3b18e67f1b4caf97914e10f6bdc7efdea57dcf24f6669d984b1b227aadd27e4",
-      "bytes": 770693
+      "sha256": "9e9a66cd534af1db607d778f56beaf9cb730df6f18b8365e424ac774a8cf45d8",
+      "bytes": 770276
     }
   },
-  "revision_tag": "20261116-mechanism-history-review",
-  "literature_cutoff": "2026-11-15"
+  "revision_tag": "20261205-foundations-agentic-self-improvement",
+  "literature_cutoff": "2026-11-15",
+  "title": "In-Context Learning for Robots: Foundations, Agentic Systems, and Self-Improvement"
 }

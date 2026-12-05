@@ -25,11 +25,11 @@ DOCS = ROOT / "docs"
 TOPIC_PAGES = (
     "vision-language-action-models.html", "learning-from-demonstration.html",
     "robot-world-models.html", "robot-memory.html", "robot-self-improvement.html",
-    "robot-navigation.html",
+    "robot-navigation.html", "agentic-robotics.html",
 )
 PAGE_NAMES = ("index.html", "paper.html", "taxonomy.html", "evaluation.html", "read.html", "topics.html", *TOPIC_PAGES)
 SITE = "https://jethrojames.github.io/awesome-robots-icl/"
-TITLE = "In-Context Learning for Robots: Methods and Applications"
+TITLE = "In-Context Learning for Robots: Foundations, Agentic Systems, and Self-Improvement"
 ARXIV = "2609.36012"
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
 

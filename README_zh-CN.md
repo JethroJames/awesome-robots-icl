@@ -3,13 +3,13 @@
 <h1>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/readme-title-dark.svg">
-    <img src="assets/readme-title-light.svg" width="1000" alt="In-Context Learning for Robots: Methods and Applications">
+    <img src="assets/readme-title-light.svg" width="1000" alt="In-Context Learning for Robots: Foundations, Agentic Systems, and Self-Improvement">
   </picture>
 </h1>
 
 <div align="center">
 
-[📄 论文](https://jethrojames.github.io/awesome-robots-icl/assets/robot-icl-survey.pdf?v=20261116) | [arXiv](https://arxiv.org/abs/2609.36012) | [🌐 项目主页](https://jethrojames.github.io/awesome-robots-icl/) | [🤗 讨论](https://huggingface.co/papers/2609.36012) | [English](README.md)
+[📄 论文](https://jethrojames.github.io/awesome-robots-icl/assets/robot-icl-survey.pdf?v=20261205) | [arXiv](https://arxiv.org/abs/2609.36012) | [🌐 项目主页](https://jethrojames.github.io/awesome-robots-icl/) | [🤗 讨论](https://huggingface.co/papers/2609.36012) | [English](README.md)
 
 Haojian Huang<sup>1,2</sup>, Zexi Li<sup>1,3</sup>, Junhao Guo<sup>1</sup>, Yehang Zhang<sup>1,2</sup>, Wenxuan Peng<sup>1,4</sup>, Bohan Zhou<sup>1,3</sup>,<br>Weilin Ruan<sup>1,3</sup>, Leyi Wu<sup>1,2</sup>, Chenxu Wang<sup>1,5</sup>, Jianchong Su<sup>1,2</sup>, Binghui Xie<sup>1,3</sup>, Wosong Chen<sup>1,2</sup>,<br>Yingjie Xu<sup>1,2</sup>, Tianhao Zhou<sup>1,2</sup>, Suzeyu Chen<sup>1,2</sup>, Pukun Zhao<sup>1</sup>, Jiaqi He<sup>1</sup>, Xinyi Li<sup>1,3</sup>,<br>Runze Li<sup>7</sup>, Peiran Dong<sup>1,3</sup>, Shaoxiang Dang<sup>1</sup>, Jing Huang<sup>1</sup>, Yingbing Chen<sup>1</sup>, Yifan Chang<sup>1</sup>,<br>Tianyi Zhang<sup>1</sup>, Shiyuan Deng<sup>1</sup>, Haozhi Wang<sup>1</sup>, Yangkai Wei<sup>1</sup>, Wenqian Li<sup>1</sup>, Han Yang<sup>1</sup>,<br>Kaiwen Zhou<sup>1</sup>, Huaping Liu<sup>5</sup>, James Cheng<sup>3</sup>, Rui Shao<sup>6</sup>, Donglin Wang<sup>7</sup>, Yaochu Jin<sup>7</sup>,<br>Jianye Hao<sup>8</sup>, Ying-Cong Chen<sup>1,2,&#42;</sup>, Yinchuan Li<sup>1,&#42;</sup>
 
@@ -24,9 +24,9 @@ Haojian Huang<sup>1,2</sup>, Zexi Li<sup>1,3</sup>, Junhao Guo<sup>1</sup>, Yeha
 <a id="overview"></a>
 <a id="introduction"></a>
 
-本仓库是综述 [*In-Context Learning for Robots: Methods and Applications*](https://arxiv.org/abs/2609.36012) 的官方配套仓库。
+本仓库是综述 [*In-Context Learning for Robots: Foundations, Agentic Systems, and Self-Improvement*](https://jethrojames.github.io/awesome-robots-icl/paper.html) 的官方配套仓库。
 
-机器人如何利用示范、指令和交互经验完成新任务，而无需为每个任务重新训练？我们以**上下文如何转化为行动**为主线，梳理条件策略、几何迁移、世界模型控制与技能／智能体执行四类方法，比较它们的迁移假设，以及训练、对应关系和记忆各自发挥的作用。综述覆盖操作与导航，并进一步讨论执行反馈、经验复用和评测。本仓库持续整理相关论文、技术报告、数据与代码，目前收录 **724 篇文献**。
+机器人如何利用新证据完成当前任务，并更有效地学习后续任务？综述以**机器人上下文学习**为主线，连接**智能体系统**与**自改进**，比较上下文条件策略、几何示范迁移、世界模型控制、技能与程序执行四类接口；进一步讨论训练、对应关系、记忆和验证如何支持执行，以及保留知识如何帮助后续任务。本仓库维护配套论文、技术报告、数据集与代码，现有 **724 项**。
 
 ![从控制、策略学习到上下文任务学习、物理递归自我改进与群体知识演进的研究脉络](assets/robot-icl-overview.png)
 
@@ -36,20 +36,22 @@ Haojian Huang<sup>1,2</sup>, Zexi Li<sup>1,3</sup>, Junhao Guo<sup>1</sup>, Yeha
 
 这篇**机器人上下文学习综述**围绕上下文证据如何变成物理行动展开。[项目页导读](https://jethrojames.github.io/awesome-robots-icl/#guide)解释基本定义、适应方式和评测问题。
 
-- **为什么需要上下文？** 演示指定任务，交互揭示隐藏状态或动力学。[第 2 节](https://jethrojames.github.io/awesome-robots-icl/assets/robot-icl-survey.pdf?v=20261116#page=5)区分这些信息来源、已有运动能力和针对新任务的微调。
-- **上下文如何改变行动？** [第 3 节](https://jethrojames.github.io/awesome-robots-icl/assets/robot-icl-survey.pdf?v=20261116#page=14)比较动作分布、运动参考、预测未来和可执行程序，以及对应关系与记忆的作用。
-- **什么时候真正有效？** [第 7 节](https://jethrojames.github.io/awesome-robots-icl/assets/robot-icl-survey.pdf?v=20261116#page=65)将对教学的响应、物理迁移和经验保留收益与可测量的评测条件联系起来。
-- **如何改善后续学习？** [第 8.5 节](https://jethrojames.github.io/awesome-robots-icl/assets/robot-icl-survey.pdf?v=20261116#page=79)将主动教学与经过验证的自省连接起来：选择有效教学、保留可迁移技能，并以 RoboCoach 和 RoboRSI 为具体研究起点。
+- **为什么需要上下文？** 演示指定任务，交互揭示隐藏状态或动力学。[第 2 节](https://jethrojames.github.io/awesome-robots-icl/read.html#sec-foundations)区分这些信息来源、已有运动能力和针对新任务的微调。
+- **上下文如何改变行动？** [第 3 节](https://jethrojames.github.io/awesome-robots-icl/read.html#sec-methods)比较动作分布、运动参考、预测未来和可执行程序，以及对应关系与记忆的作用。
+- **什么时候真正有效？** [第 7 节](https://jethrojames.github.io/awesome-robots-icl/read.html#sec-evaluation)将对教学的响应、物理迁移和经验保留收益与可测量的评测条件联系起来。
+- **如何改善后续学习？** [第 8.5 节](https://jethrojames.github.io/awesome-robots-icl/read.html#sec:icl-self-improvement)将主动教学与经过验证的自省连接起来：选择有效教学、保留可迁移技能，并以 RoboCoach 和 RoboRSI 为具体研究起点。
 
 [论文信息页](https://jethrojames.github.io/awesome-robots-icl/paper.html)提供当前作者修订稿的完整摘要和引用格式。文献目录独立于已公开稿件版本更新；邻近方法在能够解释上下文学习机制时列入相应比较分支。
 
 也可以从相关话题进入：[视觉语言动作模型](https://jethrojames.github.io/awesome-robots-icl/vision-language-action-models.html)、[示范学习](https://jethrojames.github.io/awesome-robots-icl/learning-from-demonstration.html)、[机器人世界模型](https://jethrojames.github.io/awesome-robots-icl/robot-world-models.html)、[具身智能体记忆](https://jethrojames.github.io/awesome-robots-icl/robot-memory.html)、[机器人自我改进](https://jethrojames.github.io/awesome-robots-icl/robot-self-improvement.html)及[视觉语言导航](https://jethrojames.github.io/awesome-robots-icl/robot-navigation.html)。每篇导读连接综述中的具体章节与原始研究。[查看全部专题](https://jethrojames.github.io/awesome-robots-icl/topics.html)，或[阅读完整 HTML 综述](https://jethrojames.github.io/awesome-robots-icl/read.html)。
 
+[智能体机器人专题导读](https://jethrojames.github.io/awesome-robots-icl/agentic-robotics.html)连接上下文构建、工具执行、反馈验证与知识复用。
+
 <a id="news"></a>
 
 ## 📢 最新动态
 
-- **2026-11-16**：新版综述沿机器人上下文学习的技术演进，梳理工作机制、迁移假设与局限，并融入近期研究（**115 页、690 篇参考文献**）。
+- **2026-12-05**：新版综述以机器人上下文学习为主线，贯通基础机制、智能体系统与自改进，统一讨论上下文驱动的执行、知识复用和后续学习（**115 页、690 篇参考文献**）。
 - **2026-10-14**：机器人前瞻 — <a href="https://zhidx.com/p/600798.html"><img src="docs/assets/platforms/wechat.svg" width="20" height="20" alt="WeChat" /> 一文读懂机器人的上下文学习</a>
 - **2026-10-11**：X — <a href="https://x.com/Jethro_H37/status/2109247427102531920"><img src="docs/assets/platforms/x.svg" width="20" height="20" alt="X" /> Can robots learn a new chore without retraining?</a>
 - **2026-10-05**：小红书 — <a href="https://www.xiaohongshu.com/explore/6ac357750000000002013351?xsec_token=ABiMKwxP-Lzf9MjSx9KvLeONTkrMdbtBaoT8nLuRFPZhg=&amp;xsec_source=pc_search&amp;source=web_explore_feed"><img src="docs/assets/platforms/xiaohongshu.svg" width="28" height="20" alt="Xiaohongshu" /> 机器人ICL：把示范变成行动</a>
@@ -1307,7 +1309,7 @@ LTE（ST-Mem）以语言描述、稀疏空间锚点和视觉锚点压缩物体�
 
 ```bibtex
 @article{huang2026roboticl,
-  title = {In-Context Learning for Robots: Methods and Applications},
+  title = {In-Context Learning for Robots: Foundations, Agentic Systems, and Self-Improvement},
   author = {Huang, Haojian and Li, Zexi and Guo, Junhao and Zhang, Yehang and
             Peng, Wenxuan and Zhou, Bohan and Ruan, Weilin and Wu, Leyi and
             Wang, Chenxu and Su, Jianchong and Xie, Binghui and Chen, Wosong and

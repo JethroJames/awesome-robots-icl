@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 type: dataset
 message: "Please cite the survey using the preferred citation below."
-title: "In-Context Learning for Robots: Methods and Applications \u2014 companion literature collection"
+title: "In-Context Learning for Robots: Foundations, Agentic Systems, and Self-Improvement \u2014 companion literature collection"
 url: https://jethrojames.github.io/awesome-robots-icl/
 repository-code: https://github.com/JethroJames/awesome-robots-icl
 authors:
@@ -85,7 +85,7 @@ authors:
     given-names: "Yinchuan"
 preferred-citation:
   type: article
-  title: "In-Context Learning for Robots: Methods and Applications"
+  title: "In-Context Learning for Robots: Foundations, Agentic Systems, and Self-Improvement"
   authors:
     - family-names: "Huang"
       given-names: "Haojian"

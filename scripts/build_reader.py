@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 ASSETS = DOCS / "assets/manuscript"
 SITE = "https://jethrojames.github.io/awesome-robots-icl/"
-TITLE = "In-Context Learning for Robots: Methods and Applications"
+TITLE = json.loads((DOCS / "assets/paper-metadata.json").read_text())["title"]
 SHORTCUTS = {
     "sec:intro": "sec-introduction", "sec:foundations": "sec-foundations",
     "sec:methods": "sec-methods", "sec:data": "sec-data",

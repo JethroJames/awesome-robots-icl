@@ -18,7 +18,7 @@
 
 本次进一步删除装饰性小标签、重复计数、版本条、阅读说明和重复的引用提示。版本信息集中在 `paper.html`，各页保留入口与机器可读论文元数据；摘要、完整论文正文和有意义的研究限定保持完整。
 
-论文身份为 **In-Context Learning for Robots: Methods and Applications**，arXiv:2609.36012。网站提供 2026-10-22 作者修订稿；arXiv 记录仍为 v1，首次公开日期为 2026-09-28。网页更新日期不代表论文的新版本。
+论文身份为 **In-Context Learning for Robots: Foundations, Agentic Systems, and Self-Improvement**，arXiv:2609.36012。网站提供 2026-10-22 作者修订稿；arXiv 记录仍为 v1，首次公开日期为 2026-09-28。网页更新日期不代表论文的新版本。
 
 ## 本轮修改
 

@@ -6,7 +6,7 @@
 - Evidence: docs/index.html, docs/paper.html, docs/assets/discovery.css, the accepted 2026-10-22 manuscript in ../source, and docs/assets/manuscript-release.json.
 
 ## Brand
-- Scholarly, calm, precise. Identity: Robot ICL Survey; full title: In-Context Learning for Robots: Methods and Applications; arXiv:2609.36012.
+- Scholarly, calm, precise. Identity: Robot ICL Survey; full title: In-Context Learning for Robots: Foundations, Agentic Systems, and Self-Improvement; arXiv:2609.36012.
 - Trust comes from explicit sources, visible version information and accurate attribution. Avoid promotional claims or inflated citation instructions.
 
 ## Product goals
